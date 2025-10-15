@@ -1,0 +1,36 @@
+1. 	Brasil
+1.1.	Minas Gerais
+1.1.1.	Belo Horizonte	2.722.000
+1.1.2.	Montes Claros	413.487
+1.1.3.	Uberlândia	699.097
+1.1.4.	Ipatinga	265.409
+1.2.	São Paulo
+1.2.1.	São Paulo	11.914.851
+1.2.2.	São Caetano do Sul	151.111
+1.2.3.	Ribeirão Preto	688.894
+1.2.4.	Campinas	1.181.555
+1.2.5.	Santos	429.513
+1.3.	Rio de Janeiro
+1.3.1.	Rio de Janeiro	6.747.815
+1.3.2.	Niterói	515.317
+1.3.3.	Petrópolis	306.678
+2.	Argentina
+2.1.	Córdoba
+2.1.1.	Alta Gracia	48.140
+2.1.2.	Balnearia	6.105
+2.2.	La Pampa
+2.2.1.	Santa Rosa	124.101
+2.2.2.	General Pico	53.352
+2.2.3.	General Acha	12.583
+2.2.4.	Ingeniero Luiggi	4.659
+3.	Paraguai
+3.1.	Amambay
+3.1.1.	Pedro Juan Caballero	115.583
+3.1.2.	Bella Vista	6.145
+3.2.	Concepción
+3.2.1.	Paso Barreto	4.148
+3.2.2.	San Carlos	690
+3.2.3.	Belén	10.114
+3.3.	Paraguarí
+3.3.1.	Sapucai	6.546
+3.3.2.	La Colmena	5.234

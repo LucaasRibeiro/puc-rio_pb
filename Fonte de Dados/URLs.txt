@@ -1,0 +1,15 @@
+https://economia.uol.com.br/cotacoes/
+
+http://www.yahii.com.br/dolar.html
+
+https://www.cec.com.br/
+
+Link da Microsoft com as Funções da Linguagem M - https://docs.microsoft.com/pt-br/powerquery-m/
+
+Link da Microsoft com as Funções DAX - https://docs.microsoft.com/pt-br/dax/dax-function-reference
+
+\\Projeto de BI com as funções da Linguagem M e Funções DAX
+https://app.powerbi.com/view?r=eyJrIjoiMzBmOWE4YTAtMTlkZC00MDM0LWFhZWUtMTlmZDg2YTcwNGQyIiwidCI6IjVmMmY5ODQyLTk1NjMtNDBhNC1hNWM3LTIwY2NlMjY4ZDlhNSJ9
+
+Imagem = IF(OR([Estado]="Rio de Janeiro",[Estado]="Sao Paulo"),"https://www.estadosecapitaisdobrasil.com/wp-content/uploads/2014/09/bandeira-"&SUBSTITUTE(LOWER([Estado])," ","-")&"1.png?","https://www.estadosecapitaisdobrasil.com/wp-content/uploads/2014/09/bandeira-"&SUBSTITUTE(LOWER([Estado])," ","-")&".png?")
+
